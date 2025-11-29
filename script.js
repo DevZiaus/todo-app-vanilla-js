@@ -26,6 +26,9 @@ function deleteItem(idx) {
     insertToHtml();
 }
 
+// Update todo item
+function updateItem(idx) {}
+
 // Create the todo html element from tha todos array
 function createLiElement(item, idx) {
     // Create the li item
