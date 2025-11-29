@@ -45,22 +45,27 @@ function createLiElement(item, idx) {
     labelElement = document.createElement('label');
     labelElement.textContent = item.todoTitle;
 
-    // Create the button element
-    const button = document.createElement('button');
-    button.classList.add('delete');
-    button.innerText = 'Delete';
+    // create the update button
+    const updateButton = document.createElement('button');
+    updateButton.classList.add('update');
+    updateButton.innerText = 'Update';
+
+    // Create the delete button element
+    const deleteButton = document.createElement('button');
+    deleteButton.classList.add('delete');
+    deleteButton.innerText = 'Delete';
 
     // Attaching the on click event on the button
-    button.addEventListener('click', () => {
+    deleteButton.addEventListener('click', () => {
         deleteItem(idx);
     });
 
     if (item.isCompleted === false) {
         // If not completed append only checkbox and label
-        listElement.append(checkBox, labelElement);
+        listElement.append(checkBox, labelElement, updateButton);
     } else {
         // If completed append the delete button also
-        listElement.append(checkBox, labelElement, button);
+        listElement.append(checkBox, labelElement, deleteButton);
     }
 
     // Return the list item

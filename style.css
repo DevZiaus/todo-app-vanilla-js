@@ -1,8 +1,8 @@
 /*
  * Title: To Do List CSS file
  * Description: This file has all the styles associated with the To Do App project
- * Author: Sumit Saha ( Learn with Sumit )
- * Date: 12/16/2020
+ * Author:DevZiaus
+ * Date: 28/11/2025
  *
  */
 
@@ -19,6 +19,10 @@
     border-radius: 10px;
     border: 4px solid #b1c9bb;
     font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 h1,
@@ -37,8 +41,14 @@ h2 {
 }
 
 .logo {
-    width: 100%;
+    width: 150px;
+    height: 150px;
     text-align: center;
+    border: 2px solid #000;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .logo img {
@@ -57,14 +67,11 @@ h2 {
     margin: 15px 0;
 }
 
-.todo-list {
-    float: left;
-    width: 46%;
-}
-
-.complete-list {
-    float: right;
-    width: 46%;
+.todo-lists {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
 }
 
 ul {
