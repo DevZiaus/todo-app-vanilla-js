@@ -101,13 +101,17 @@ li {
     align-items: center;
 }
 
-.update,
-.complete,
-.incomplete,
-.delete {
+.btn {
     color: Blue;
     border: 0px;
     padding: 3px 5px;
+    cursor: pointer;
+    background-color: transparent;
+    transition: background-color 0.3s linear;
+}
+
+.btn:hover {
+    background-color: #0095da80;
 }
 
 .complete {

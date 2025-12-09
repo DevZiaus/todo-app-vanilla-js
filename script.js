@@ -46,14 +46,11 @@ function createLiElement(item, idx) {
     // Create the li item
     const listElement = document.createElement("li");
     listElement.classList.add("item");
-
-    // Create the label element
-    labelElement = document.createElement("label");
-    labelElement.textContent = item.todoTitle;
+    listElement.textContent = item.todoTitle;
 
     // create the update button
     const updateButton = document.createElement("button");
-    updateButton.classList.add("update");
+    updateButton.classList.add("btn", "update");
     updateButton.innerHTML = '<i class="fa-solid fa-pen-to-square"></i>';
 
     // Attaching the on click event on the button
@@ -63,7 +60,7 @@ function createLiElement(item, idx) {
 
     // Create the mark complete button element
     const markCompleteButton = document.createElement("button");
-    markCompleteButton.classList.add("complete");
+    markCompleteButton.classList.add("btn", "complete");
     markCompleteButton.innerHTML = '<i class="fa-solid fa-check"></i>';
 
     // Attaching the on click event on the button
@@ -73,12 +70,12 @@ function createLiElement(item, idx) {
 
     // Create the delete button element
     const deleteButton = document.createElement("button");
-    deleteButton.classList.add("delete");
+    deleteButton.classList.add("btn", "delete");
     deleteButton.innerHTML = '<i class="fa-solid fa-xmark"></i>';
 
     // Create the mark incomplete button element
     const markIncompleteButton = document.createElement("button");
-    markIncompleteButton.classList.add("incomplete");
+    markIncompleteButton.classList.add("btn", "incomplete");
     markIncompleteButton.innerHTML = '<i class="fa-solid fa-rotate-left"></i>';
 
     // Attaching the on click event on the button
@@ -98,11 +95,11 @@ function createLiElement(item, idx) {
     if (item.isCompleted === false) {
         buttons.append(markCompleteButton, updateButton, deleteButton);
         // If not completed append only checkbox and label
-        listElement.append(labelElement, buttons);
+        listElement.append(buttons);
     } else {
         buttons.append(markIncompleteButton, deleteButton);
         // If completed append the delete button also
-        listElement.append(labelElement, buttons);
+        listElement.append(buttons);
     }
 
     // Return the list item
