@@ -7,7 +7,6 @@
 -   [TODO app with vanilla JS](#todo-app-with-vanilla-js)
     -   [Table of Contents](#table-of-contents)
     -   [Features](#features)
-    -   [Pending](#pending)
     -   [How to run](#how-to-run)
 
 <!-- Features -->
@@ -16,15 +15,10 @@
 
 -   Create Todos
 -   List all Todos
+-   Delete a todo
+-   Update todo
 -   Make a todo Complete
 -   Make a todo Incomplete
--   Delete a completed todo
-
-<!-- Future Plan-->
-
-## Pending
-
--   make the update button work
 
 <!-- HOW TO RUN -->
 

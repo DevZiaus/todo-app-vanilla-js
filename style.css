@@ -57,6 +57,11 @@ h2 {
 
 .new-task-container {
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
 }
 
 .box {
@@ -69,7 +74,8 @@ h2 {
 
 .todo-lists {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    align-items: flex-start;
     justify-content: space-between;
     gap: 40px;
 }
@@ -81,22 +87,47 @@ ul {
 }
 
 li {
-    padding: 10px;
+    padding: 10px 10px 10px 0;
     border-bottom: 1px dotted #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.update {
-    float: right;
-    background-color: blue;
-    color: white;
+.buttons-container {
+    display: flex;
+    gap: 5px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.update,
+.complete,
+.incomplete,
+.delete {
+    color: Blue;
     border: 0px;
     padding: 3px 5px;
+}
+
+.complete {
+    color: green;
+}
+
+.incomplete {
+    color: orange;
 }
 
 .delete {
-    float: right;
-    background-color: red;
-    color: white;
-    border: 0px;
-    padding: 3px 5px;
+    color: red;
+}
+
+@media screen and (min-width: 600px) {
+    .new-task-container {
+        flex-direction: row;
+    }
+
+    .todo-lists {
+        flex-direction: row;
+    }
 }
